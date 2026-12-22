@@ -7,7 +7,7 @@ credential can also be added to Apple Wallet.
 
 It extends my earlier [academic-vc](https://github.com/sophialiuhk2007/academic-vc) project. That one only
 handled diplomas and club memberships; this portal supports **any credential type** defined by a template.
-The matching holder app is [VeriTrust Wallet](https://github.com/sophialiuhk2007/AwesomeProject)
+The matching holder app is [VeriTrust Wallet](https://github.com/sophialiuhk2007/veritrust-wallet)
 (React Native, on the App Store as VeriTrust).
 
 ## Features
